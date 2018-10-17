@@ -1,6 +1,6 @@
 **GOS-ASM** is distributed as standalone Python package with the help of [PyPI](https://pypi.python.org/pypi) platform or [Anaconda Cloud](https://anaconda.org). Installation process is thus very simple and is supported on all major platform, where Python language interpreter is available. 
 
-GOS-ASM installation add an executable script `gos-asm.py` to your `PATH`, and shall be used to run **GOS-ASM**. For more on usage please refer to the corresponding [Usage wiki page]().
+GOS-ASM installation add an executable script `gos-asm.py` to your `PATH`, and shall be used to run GOS-ASM. For more on usage please refer to the corresponding [Usage wiki page]().
 
  > Note: only Linux and Mac OS were tested with respect to the installation process. If you are considering using GOS-ASM on windows -- please let us know, so we can use your help in testing it out and making available for everyone else.
 
